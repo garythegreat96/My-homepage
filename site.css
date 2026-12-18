@@ -209,14 +209,6 @@ button { cursor: pointer; }
   .score-card { min-height: 210px; }
 }
 @media (max-width: 660px) {
-  .personal-shell { width: min(100% - 36px, 520px); }
-  .personal-top { height: 68px; }
-  .intro { padding: 61px 0 46px; }
-  .intro-copy { font-size: 16px; }
-  .about-block { grid-template-columns: 1fr; gap: 13px; }
-  .project-card { padding: 17px; gap: 13px; }
-  .project-mark { width: 42px; height: 42px; flex-basis: 42px; }
-  .project-text strong { font-size: 19px; }
   .sidebar { position: sticky; inset: 0 0 auto; width: auto; height: auto; padding: 0 12px; border-right: 0; border-bottom: 1px solid var(--line); }
   .brand { padding: 10px 5px 8px; font-size: 16px; }
   .brand-icon { width: 30px; height: 30px; border-radius: 10px; font-size: 17px; }

@@ -4,8 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f5f4ef">
-  <meta name="description" content="Gary Xiao's personal website and projects.">
-  <title>Gary Xiao — Personal Website</title>
+  <meta name="description" content="Gary Xiao explores ideas by making small things, tools, and playful projects.">
+  <title>Gary Xiao — Curious, made visible</title>
   <script>
     const projectHost = {
       "hstasis.garyxiao.org": "/my-project.html",
@@ -15,64 +15,85 @@
     if (projectPath) window.location.replace(projectPath);
   </script>
   <link rel="stylesheet" href="site.css">
+  <script src="homepage.js" defer></script>
 </head>
-<body class="personal-page">
-  <main class="personal-shell">
-    <header class="personal-top">
-      <a class="wordmark" href="index.html" aria-label="Gary Xiao home">GX<span>.</span></a>
-      <span class="top-note">Ideas, routines &amp; small experiments</span>
+<body class="personal-page home-page">
+  <main class="home-shell">
+    <header class="home-top">
+      <a class="wordmark" href="/" aria-label="Gary Xiao home">GX<span>.</span></a>
+      <nav class="home-nav" aria-label="Main navigation">
+        <a href="#projects">Projects</a>
+        <a href="#about">About</a>
+        <a class="nav-play" href="/daily-play.html">Daily Play <span aria-hidden="true">↗</span></a>
+      </nav>
     </header>
 
-    <section class="intro" aria-labelledby="welcome">
-      <p class="eyebrow">Gary Xiao · Personal site</p>
-      <h1 id="welcome">Always<br>curious<span class="accent-dot">.</span></h1>
-      <p class="intro-copy">I like exploring new ideas, learning how things work, and making things of my own.</p>
-    </section>
-
-    <section class="about-block" aria-labelledby="about-title">
-      <div>
-        <p class="eyebrow">Outside the screen</p>
-        <h2 id="about-title">A few things I enjoy.</h2>
+    <section class="home-hero" aria-labelledby="welcome">
+      <div class="hero-copy">
+        <p class="hero-eyebrow"><span class="live-dot" aria-hidden="true"></span>Personal site · Always in progress</p>
+        <h1 id="welcome">Curiosity,<br><em>made visible.</em></h1>
+        <p class="hero-description">I’m Gary Xiao. I like exploring new ideas, learning how things work, and making things of my own.</p>
+        <div class="hero-actions">
+          <a class="hero-link primary-link" href="#projects">Explore my projects <span aria-hidden="true">↓</span></a>
+          <a class="hero-link" href="/daily-play.html">Take a tiny break <span aria-hidden="true">↗</span></a>
+        </div>
       </div>
-      <p class="about-copy">Swimming, playing cello, and getting lost in a good book.</p>
+
+      <aside class="spark-card" aria-labelledby="spark-title">
+        <div class="spark-art" aria-hidden="true">
+          <span class="spark-orbit orbit-one"></span>
+          <span class="spark-orbit orbit-two"></span>
+          <span class="spark-core">?</span>
+          <span class="spark-star star-one">✳</span>
+          <span class="spark-star star-two">✦</span>
+        </div>
+        <div class="spark-content">
+          <p class="spark-label" id="spark-title">A question to play with <span>· 01</span></p>
+          <p class="spark-prompt" id="spark-prompt" aria-live="polite">What could a cello teach a daily routine about rhythm?</p>
+          <button id="spark-remix" class="spark-button" type="button">Shuffle the spark <span aria-hidden="true">↻</span></button>
+        </div>
+      </aside>
+      <a class="hero-index" href="#projects"><span>Scroll to explore</span><span aria-hidden="true">↓</span></a>
     </section>
 
-    <section class="project-block" aria-labelledby="projects-title">
-      <p class="eyebrow">Selected experiments</p>
-      <div class="project-list">
-        <a class="project-card" href="https://hstasis.garyxiao.org/">
-          <span class="project-mark" aria-hidden="true">01</span>
-          <span class="project-text">
-            <span class="project-kicker">Wellness · Personal project</span>
-            <strong id="projects-title">Homeostasis</strong>
-            <span>A simple dashboard for building healthy daily routines.</span>
-          </span>
-          <span class="project-arrow" aria-hidden="true">↗</span>
+    <section class="work-section" id="projects" aria-labelledby="work-title">
+      <div class="section-intro">
+        <p class="section-label">01 / Selected experiments</p>
+        <h2 id="work-title">Things I’ve been making<span>.</span></h2>
+      </div>
+      <div class="work-list">
+        <a class="work-item" href="https://hstasis.garyxiao.org/">
+          <span class="work-number">01</span>
+          <span class="work-copy"><span class="work-type">Wellness · Personal project</span><strong>Homeostasis</strong><span>A simple dashboard for building healthy daily routines.</span></span>
+          <span class="work-arrow" aria-hidden="true">↗</span>
         </a>
-        <a class="project-card" href="https://oideas.garyxiao.org/">
-          <span class="project-mark idea-mark" aria-hidden="true">02</span>
-          <span class="project-text">
-            <span class="project-kicker">Ideas · In progress</span>
-            <strong>Original Ideas</strong>
-            <span>Explore similar ideas and record an informal first-posted timestamp.</span>
-          </span>
-          <span class="project-arrow" aria-hidden="true">↗</span>
+        <a class="work-item" href="https://oideas.garyxiao.org/">
+          <span class="work-number">02</span>
+          <span class="work-copy"><span class="work-type">Ideas · In progress</span><strong>Original Ideas</strong><span>Explore similar ideas and record an informal first-posted timestamp.</span></span>
+          <span class="work-arrow" aria-hidden="true">↗</span>
         </a>
-        <a class="project-card" href="/daily-play.html">
-          <span class="project-mark idea-mark" aria-hidden="true">03</span>
-          <span class="project-text">
-            <span class="project-kicker">Games · Daily</span>
-            <strong>Daily Play</strong>
-            <span>A quick quiz, a word scramble, and a number game.</span>
-          </span>
-          <span class="project-arrow" aria-hidden="true">→</span>
+        <a class="work-item" href="/daily-play.html">
+          <span class="work-number">03</span>
+          <span class="work-copy"><span class="work-type">Games · Daily</span><strong>Daily Play</strong><span>A quick quiz, a word scramble, and a number game.</span></span>
+          <span class="work-arrow" aria-hidden="true">↗</span>
         </a>
       </div>
     </section>
 
-    <footer class="personal-footer">
-      <span>Gary Xiao</span>
-      <a href="https://github.com/garythegreat96" target="_blank" rel="noreferrer">GitHub ↗</a>
+    <section class="about-section" id="about" aria-labelledby="about-title">
+      <p class="section-label">02 / Off-screen</p>
+      <div class="about-content">
+        <h2 id="about-title">A few other things<br>I make time for.</h2>
+        <div class="interest-list" aria-label="Interests">
+          <span>Swimming</span><span>Cello</span><span>Reading</span>
+        </div>
+      </div>
+    </section>
+
+    <footer class="home-footer">
+      <a class="footer-wordmark" href="/">GX<span>.</span></a>
+      <span>Made with curiosity.</span>
+      <a href="https://github.com/garythegreat96" target="_blank" rel="noreferrer">GitHub <span aria-hidden="true">↗</span></a>
     </footer>
   </main>
 </body>

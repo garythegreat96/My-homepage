@@ -1,0 +1,48 @@
+.play-shell { width: min(690px, calc(100% - 44px)); margin: 0 auto; }
+.play-top { height: 76px; display: flex; align-items: center; justify-content: space-between; border-bottom: 1px solid var(--line); }
+.play-back, .play-footer a { color: var(--muted); font-size: 12px; }
+.play-back:hover, .play-footer a:hover { color: var(--green-dark); }
+.play-intro { padding: 53px 0 26px; }
+.play-intro h1 { margin: 0; font: 600 clamp(42px, 8vw, 58px)/1 'DM Sans', sans-serif; letter-spacing: -.07em; }
+.play-lede { margin: 13px 0 8px; color: var(--muted); font-size: 14px; }
+.play-score { margin: 0; color: var(--green-dark); font-size: 12px; font-weight: 600; }
+.score-divider { padding: 0 5px; color: #aab7ae; }
+.game-list { border-top: 1px solid var(--line); }
+.play-game { padding: 21px 0 23px; border-bottom: 1px solid var(--line); }
+.game-heading { display: flex; align-items: center; gap: 10px; }
+.game-number { color: var(--green); font: 600 11px monospace; }
+.game-heading h2 { margin: 0; font: 600 17px 'DM Sans', sans-serif; letter-spacing: -.03em; }
+.game-progress { margin-left: auto; color: var(--muted); font-size: 11px; }
+.game-question { margin: 17px 0; font-size: 16px; line-height: 1.5; }
+.answer-row { display: flex; gap: 9px; }
+.play-button { min-height: 39px; padding: 0 15px; border: 1px solid var(--green); border-radius: 9px; background: var(--green); color: white; font-size: 12px; font-weight: 600; }
+.play-button:hover:not(:disabled) { background: var(--green-dark); }
+.play-button.secondary { min-width: 92px; background: white; color: var(--green-dark); }
+.play-button.secondary:hover:not(:disabled) { background: var(--green-soft); }
+.play-button:disabled { cursor: default; opacity: .55; }
+.scrambled-word { margin: 17px 0 2px; color: var(--green-dark); font: 700 25px 'DM Sans', sans-serif; letter-spacing: .12em; }
+.game-hint { margin: 0 0 12px; color: var(--muted); font-size: 12px; }
+.play-form { display: flex; gap: 8px; max-width: 390px; }
+.play-form input { min-width: 0; flex: 1; min-height: 39px; padding: 8px 11px; border: 1px solid var(--line); border-radius: 9px; background: white; color: var(--ink); }
+.play-form input:focus { outline: 2px solid #b8d5c8; outline-offset: 1px; }
+.game-feedback { min-height: 17px; margin: 10px 0 0; color: var(--muted); font-size: 12px; line-height: 1.5; }
+.game-feedback.success { color: var(--green-dark); }
+.game-feedback.error { color: #a34f48; }
+.text-action { margin-top: 2px; padding: 4px 0; border: 0; background: none; color: var(--green-dark); font-size: 12px; font-weight: 600; }
+.play-game.is-done .game-heading h2::after { margin-left: 8px; color: var(--green); content: '✓'; font-size: 13px; }
+.play-footnote { margin: 18px 0; color: var(--muted); font-size: 11px; line-height: 1.6; }
+.play-footer { padding: 17px 0 28px; border-top: 1px solid var(--line); }
+.visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; clip-path: inset(50%); }
+@media (max-width: 600px) {
+  .play-shell { width: min(100% - 36px, 500px); }
+  .play-top { height: 67px; }
+  .play-intro { padding: 43px 0 20px; }
+  .play-game { padding: 18px 0 20px; }
+  .game-question { font-size: 15px; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .play-game { animation: arrive .35s ease both; }
+  .play-game:nth-child(2) { animation-delay: .06s; }
+  .play-game:nth-child(3) { animation-delay: .12s; }
+  @keyframes arrive { from { opacity: .6; transform: translateY(4px); } to { opacity: 1; transform: translateY(0); } }
+}

@@ -1,5 +1,6 @@
-.play-shell { width: min(690px, calc(100% - 44px)); margin: 0 auto; }
-.play-top { height: 76px; display: flex; align-items: center; justify-content: space-between; border-bottom: 1px solid var(--line); }
+ .play-page { --ink:#171817; --muted:#6f706b; --line:#deded7; --paper:#f5f4ef; --white:#fffefa; --green:#505cff; --green-dark:#343fc7; --green-soft:#e9eaff; }
+.play-shell { width: min(720px, calc(100% - 48px)); margin: 0 auto; }
+ .play-top { height: 78px; display: flex; align-items: center; justify-content: space-between; border-bottom: 1px solid var(--line); }
 .play-back, .play-footer a { color: var(--muted); font-size: 12px; }
 .play-back:hover, .play-footer a:hover { color: var(--green-dark); }
 .play-intro { padding: 53px 0 26px; }
@@ -8,7 +9,7 @@
 .play-score { margin: 0; color: var(--green-dark); font-size: 12px; font-weight: 600; }
 .score-divider { padding: 0 5px; color: #aab7ae; }
 .game-list { border-top: 1px solid var(--line); }
-.play-game { padding: 21px 0 23px; border-bottom: 1px solid var(--line); }
+ .play-game { padding: 22px 0 25px; border-bottom: 1px solid var(--line); }
 .game-heading { display: flex; align-items: center; gap: 10px; }
 .game-number { color: var(--green); font: 600 11px monospace; }
 .game-heading h2 { margin: 0; font: 600 17px 'DM Sans', sans-serif; letter-spacing: -.03em; }
@@ -16,7 +17,10 @@
 .game-question { margin: 17px 0; font-size: 16px; line-height: 1.5; }
 .answer-row { display: flex; gap: 9px; }
 .play-button { min-height: 39px; padding: 0 15px; border: 1px solid var(--green); border-radius: 9px; background: var(--green); color: white; font-size: 12px; font-weight: 600; }
-.play-button:hover:not(:disabled) { background: var(--green-dark); }
+ .play-button:hover:not(:disabled) { background: var(--green-dark); }
+.play-page .play-button { border-radius: 4px; }
+.play-page .play-form input { border-radius: 4px; background: transparent; }
+.play-page .play-game.is-done .game-heading h2::after { content: ' / done'; font: 500 10px Inter, sans-serif; letter-spacing: .03em; text-transform: uppercase; }
 .play-button.secondary { min-width: 92px; background: white; color: var(--green-dark); }
 .play-button.secondary:hover:not(:disabled) { background: var(--green-soft); }
 .play-button:disabled { cursor: default; opacity: .55; }
